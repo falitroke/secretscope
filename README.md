@@ -100,6 +100,23 @@ pytest
 - [ ] Custom rule packs via YAML
 - [ ] Baseline mode: only report *new* findings
 
+## Why this exists
+
+Most of my work has been in critical infrastructure environments where a
+leaked credential in a repository can turn into an incident report. The
+commercial scanners I used were either too heavy for air-gapped machines or
+too noisy to triage. I wanted something that runs offline, finishes in
+seconds, and explains *why* it flagged a line — entropy plus readable
+patterns, no cloud calls. That is exactly what this is.
+
+## About
+
+Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
+years in critical systems.
+
+- Blog: https://falifuentes.com
+- LinkedIn: https://linkedin.com/in/rafaelfuente
+
 ## License
 
 MIT
