@@ -1,5 +1,10 @@
 # SecretScope
 
+[![CI](https://github.com/falitroke/secretscope/actions/workflows/ci.yml/badge.svg)](https://github.com/falitroke/secretscope/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/secretscope)](https://pypi.org/project/secretscope/)
+[![Downloads](https://img.shields.io/pypi/dm/secretscope)](https://pypi.org/project/secretscope/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 **Fast, zero-dependency secret scanner for files, repositories and git history.**
 
 SecretScope hunts for leaked credentials in source trees before they reach production:
