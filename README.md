@@ -109,6 +109,18 @@ too noisy to triage. I wanted something that runs offline, finishes in
 seconds, and explains *why* it flagged a line — entropy plus readable
 patterns, no cloud calls. That is exactly what this is.
 
+## Installation
+
+```bash
+pip install secretscope
+```
+
+Then scan a repository:
+
+```bash
+secretscope scan .
+```
+
 ## About
 
 Maintained by Rafael Fuentes — infrastructure and security engineer with 21+
